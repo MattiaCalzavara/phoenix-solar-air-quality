@@ -12,7 +12,7 @@
     <div class="wrap">
       <div class="course">
         <span>Inferential Statistics</span>
-        <nav aria-label="Page sections"><a href="#results">Results</a><a href="#method">Method</a><a href="#run">Reproduce</a></nav>
+        <nav aria-label="Page sections"><a href="#results">Results</a><a href="#method">Method</a><a href="#reports">Report</a></nav>
       </div>
       <h1>Air quality and solar yield in Phoenix</h1>
       <p>An R study linking daily particulate matter, weather and photovoltaic production across four sites in Phoenix during 2023.</p>
@@ -34,10 +34,10 @@
     <section id="method" aria-labelledby="method-title">
       <h2 id="method-title">Method</h2><p>Join daily EPA and NASA POWER measurements with weather and PVDAQ production. Divide plant output by installed capacity, filter to low-cloud days without reported rain, and fit separate log-yield models for PM₂.₅, PM₁₀ and days since significant rainfall.</p>
     </section>
-    <section id="run" aria-labelledby="run-title">
-      <h2 id="run-title">Reproduce the analysis</h2><p>Run these commands from the repository root with R installed. The first uses synthetic data. The second uses the bundled real inputs and an imperial-unit Phoenix 2023 CSV from Visual Crossing. The <a href="assets/coefficients.csv" download>observed model results</a> are available as CSV.</p>
-      <pre><code>Rscript analyze.R --demo results
-Rscript analyze.R /path/to/phoenix-weather.csv results</code></pre>
+    <section id="reports" aria-labelledby="reports-title">
+      <h2 id="reports-title">Report and results</h2>
+      <p>The original report documents the study design, exploratory analyses and model output. The portfolio chart and coefficient table come from the revised pipeline. The report&#x27;s rounded percentage estimates use a linear approximation, while this page applies the exact log-model conversion.</p>
+      <p><strong><a href="assets/phoenix-solar-study.pdf">Full study report (PDF)</a></strong></p><p><a href="assets/coefficients.csv">Recalculated regression coefficients (CSV)</a></p>
     </section>
   </main>
   <footer class="wrap">Mattia Calzavara and Riccardo Pesce · Sources: <a href="https://aqs.epa.gov/aqsweb/airdata/download_files.html">EPA AQS</a>, <a href="https://power.larc.nasa.gov/docs/referencing/">NASA POWER</a>, <a href="https://doi.org/10.25984/1846021">PVDAQ</a> and <a href="https://www.visualcrossing.com/weather-query-builder/phoenix/us/2023-01-01/2023-12-31/">Visual Crossing</a>.</footer>
